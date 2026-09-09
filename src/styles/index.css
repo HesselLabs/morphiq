@@ -114,6 +114,19 @@ input[type="checkbox"] { width: 15px; height: 15px; padding: 0; accent-color: va
   background: var(--bg-panel); box-shadow: 0 8px 24px rgb(0 0 0 / 0.28);
 }
 .toolbar-menu--left { left: 0; right: auto; }
+.update-trigger { position: relative; flex-shrink: 0; }
+.update-trigger__dot { position: absolute; top: 3px; right: 3px; width: 6px; height: 6px; border-radius: 50%; background: var(--selection); }
+.update-dialog { width: min(520px, calc(100vw - 40px)); max-height: calc(100vh - 48px); padding: 20px; border: 1px solid var(--border); border-radius: 6px; color: var(--text); background: var(--bg-panel); overflow: auto; font-size: 13px; }
+.update-dialog::backdrop { background: rgb(0 0 0 / 0.45); }
+.update-dialog__header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding-bottom: 14px; border-bottom: 1px solid var(--border-soft); }
+.update-dialog h2 { margin: 0 0 4px; font-size: 17px; }
+.update-dialog__header span, .update-hint { color: var(--text-muted); font-size: 12px; }
+.update-preference { display: flex; align-items: center; gap: 9px; margin-top: 16px; }
+.update-notes { white-space: pre-wrap; overflow-wrap: anywhere; user-select: text; max-height: 240px; overflow-y: auto; line-height: 1.7; }
+.update-dialog__actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.update-dialog__actions button { padding: 5px 12px; }
+.update-dialog .update-install { background: var(--accent); color: white; }
+.update-dialog progress { width: 100%; accent-color: var(--accent); }
 .toolbar-menu button { width: 100%; padding: 6px 9px; border: 0; text-align: left; background: transparent; }
 .toolbar-menu__label {
   display: block; margin: 3px 5px 2px; padding-top: 5px; border-top: 1px solid var(--border);

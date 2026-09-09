@@ -1,7 +1,7 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "Morphiq",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "identifier": "com.morphiq.desktop",
   "build": {
     "beforeDevCommand": "pnpm dev",
@@ -29,7 +29,9 @@
   },
   "bundle": {
     "active": true,
-    "targets": ["nsis"],
+    "targets": [
+      "nsis"
+    ],
     "category": "GraphicsAndDesign",
     "shortDescription": "2D image morphology analysis",
     "longDescription": "Offline, inspectable target segmentation and morphology measurements for microscopy images.",
@@ -39,6 +41,18 @@
       "icons/128x128@2x.png",
       "icons/icon.icns",
       "icons/icon.ico"
-    ]
+    ],
+    "createUpdaterArtifacts": true
+  },
+  "plugins": {
+    "updater": {
+      "endpoints": [
+        "https://github.com/Hessel2333/morphiq/releases/latest/download/latest.json"
+      ],
+      "windows": {
+        "installMode": "passive"
+      },
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IENDOUVEODM4NTVCM0RBMUQKUldRZDJyTlZPTmllekF5ZE5wbkxJa284dkZkZ1FEdmYyaG9tTTJNTGxuOWtFQjJLblhMZFZxQ08K"
+    }
   }
 }

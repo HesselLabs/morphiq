@@ -1,7 +1,7 @@
 {
   "name": "morphiq",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -13,6 +13,7 @@
   "dependencies": {
     "@tauri-apps/api": "^2.8.0",
     "@tauri-apps/plugin-dialog": "^2.4.0",
+    "@tauri-apps/plugin-updater": "^2.11.0",
     "echarts": "6.1.0",
     "lucide-react": "^0.468.0",
     "react": "^19.1.1",

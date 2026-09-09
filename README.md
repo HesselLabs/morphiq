@@ -36,6 +36,8 @@ recognize material classes.
 - Repeated-context CSV, original-resolution annotated PNG, JSON sessions, and
   offline Word/PDF analysis reports with original/annotated images, a distribution
   chart, statistics, parameters, and the scientific 2D-measurement note.
+- Signed in-app updates from GitHub Releases, manual/optional automatic checks,
+  and release notes on the first launch after an upgrade.
 - English/Simplified Chinese UI, system/light/dark themes, and a compact desktop
   layout.
 
@@ -87,8 +89,10 @@ pnpm tauri build
 ```
 
 On Windows, Tauri creates an NSIS installer under
-`src-tauri/target/release/bundle/nsis`. Signing/notarization is intentionally not
-configured in the repository.
+`src-tauri/target/release/bundle/nsis`. Release builds require the updater signing
+private key via `TAURI_SIGNING_PRIVATE_KEY`. Windows Authenticode signing is not
+configured. See [`docs/updating.md`](docs/updating.md) for the release procedure.
+Only update checks/downloads use the network; image analysis remains offline.
 
 ## Scientific notes
 

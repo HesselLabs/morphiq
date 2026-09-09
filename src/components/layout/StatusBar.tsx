@@ -1,4 +1,5 @@
 import { useI18n } from "../../lib/i18n";
+import { version } from "../../../package.json";
 import { bestScaleDisplay, formatValue, unitSymbol } from "../../lib/units";
 import { useAnalysisStore } from "../../stores/analysis-store";
 
@@ -8,7 +9,7 @@ export function StatusBar() {
   if (!state.opened) {
     return (
       <footer className="status-bar">
-        <span>Morphiq 0.1</span>
+        <span>{t("appName")} {version}</span>
         <span className="status-bar__spacer" />
         <span>{state.processingState === "loading" ? t("loading") : t("ready")}</span>
       </footer>

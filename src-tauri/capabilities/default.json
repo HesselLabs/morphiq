@@ -3,5 +3,5 @@
   "identifier": "main-capability",
   "description": "Minimal capability for the main MorphiQ window",
   "windows": ["main"],
-  "permissions": ["core:default", "dialog:default"]
+  "permissions": ["core:default", "dialog:default", "updater:default"]
 }

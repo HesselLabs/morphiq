@@ -15,6 +15,7 @@ import { api } from "../../lib/tauri";
 import { useAnalysisStore } from "../../stores/analysis-store";
 import type { ReportFormat, ThemeMode, ViewerMode } from "../../types/analysis";
 import { BrandMark } from "./BrandMark";
+import { UpdateControl } from "../../features/updates/UpdateControl";
 
 export function Toolbar() {
   const { locale, setLocale, t } = useI18n();
@@ -115,6 +116,7 @@ export function Toolbar() {
 
   useEffect(() => {
     const handleKey = (event: KeyboardEvent) => {
+      if (document.querySelector("dialog[open]")) return;
       const command = event.ctrlKey || event.metaKey;
       if (command && event.key.toLowerCase() === "o") {
         event.preventDefault();
@@ -239,6 +241,7 @@ export function Toolbar() {
       >
         {locale === "en" ? "EN" : "中"}
       </button>
+      <UpdateControl />
       <button
         className="toolbar-icon-button"
         onClick={cycleTheme}

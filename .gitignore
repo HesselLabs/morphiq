@@ -7,3 +7,5 @@ src-tauri/target/
 coverage/
 docs/qa/
 *.morphiq.json
+.env*
+*.key
