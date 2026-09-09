@@ -1,0 +1,31 @@
+[package]
+name = "morphiq"
+version = "0.1.0"
+description = "Lightweight image morphology and target analysis"
+authors = ["MorphiQ contributors"]
+edition = "2021"
+
+[lib]
+name = "morphiq_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+ab_glyph = "0.2"
+base64 = "0.22"
+csv = "1.3"
+docx-rs = "0.4.22"
+font8x8 = "0.3.1"
+image = { version = "0.25", default-features = false, features = ["bmp", "jpeg", "png", "tiff", "webp"] }
+printpdf = { version = "0.12.6", default-features = false, features = ["html", "png"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+thiserror = "2"
+tiff = "0.11"
+
+[dev-dependencies]
+tempfile = "3"
