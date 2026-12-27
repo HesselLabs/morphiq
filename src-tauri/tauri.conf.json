@@ -47,7 +47,7 @@
   "plugins": {
     "updater": {
       "endpoints": [
-        "https://github.com/Hessel2333/morphiq/releases/latest/download/latest.json"
+        "https://github.com/HesselLabs/morphiq/releases/latest/download/latest.json"
       ],
       "windows": {
         "installMode": "passive"

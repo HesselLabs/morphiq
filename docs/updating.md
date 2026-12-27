@@ -45,7 +45,7 @@ bundled localized release notes when downloaded notes are unavailable.
    upload the installer, `.sig`, `latest.json` and `SHA256SUMS.txt`, then publish it
    as the latest stable release. Do not replace a released installer's bytes.
 5. Verify the public manifest at
-   `https://github.com/Hessel2333/morphiq/releases/latest/download/latest.json`
+   `https://github.com/HesselLabs/morphiq/releases/latest/download/latest.json`
    and the installer's signature/hash. Exercise a manual check in the installed app.
 
 The initial v0.1.0 did not contain an updater, so it must be upgraded using the

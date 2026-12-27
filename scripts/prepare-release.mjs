@@ -27,7 +27,7 @@ const manifest = {
   pub_date: new Date().toISOString(),
   platforms: { "windows-x86_64": {
     signature,
-    url: `https://github.com/Hessel2333/morphiq/releases/download/v${pkg.version}/${name}`,
+    url: `https://github.com/HesselLabs/morphiq/releases/download/v${pkg.version}/${name}`,
   } },
 };
 await mkdir(resolve(outputDirectory), { recursive: true });
